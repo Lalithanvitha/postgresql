@@ -1,0 +1,6 @@
+CREATE TABLE users(
+id INT PRIMARY KEY,
+name TEXT,
+email TEXT
+);
+SELECT * FROM users;
